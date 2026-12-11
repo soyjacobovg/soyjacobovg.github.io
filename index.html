@@ -381,6 +381,25 @@ a.card:focus-visible {outline:3px solid #b35034;outline-offset:-4px;}
 .section-intro-accent h2 { color: #fff; }
 .section-intro-accent p { color: #e5e5e5; }
 </style>
+
+<style>
+/* Rifa Tribu Bazar: caso de aplicación web */
+.raffle-case { grid-column: span 2; background: #ffff33; min-width: 0; }
+.raffle-case .system-text-padding { padding: clamp(30px, 4vw, 56px); }
+.raffle-case .tag { border-color: #111; }
+.raffle-case h3 { font-size: clamp(1.8rem, 3vw, 2.8rem); line-height: 1.05; }
+.raffle-case .raffle-lead { font-size: 1.1rem; max-width: 690px; margin-bottom: 24px; }
+.raffle-case p, .raffle-case li { color: #222; }
+.raffle-features { display: grid; gap: 14px; list-style: none; max-width: 720px; }
+.raffle-features strong { display: block; margin-bottom: 3px; }
+.raffle-tech { margin-top: 26px; border-top: 1px solid #1114; padding-top: 18px; }
+.raffle-tech summary { cursor: pointer; font-weight: 600; padding: 6px 0; }
+.raffle-tech p { margin-top: 12px; font-size: .85rem; line-height: 1.6; }
+.raffle-case .project-visit { color: #111; text-decoration: none; margin-top: 26px; }
+.raffle-case .project-visit:hover { background: #111; color: #fff; }
+.raffle-case .project-visit:focus-visible { outline: 3px solid #111; outline-offset: 4px; }
+@media (max-width: 768px) { .raffle-case { grid-column: auto; } }
+</style>
 </head>
 <body>
 
@@ -515,6 +534,25 @@ a.card:focus-visible {outline:3px solid #b35034;outline-offset:-4px;}
                 <span class="project-visit">Ver libro en Amazon ↗</span></div>
                 <div class="card-image"><img src="libro.png" alt="Libro Seguimos Siendo Tribu" loading="lazy"></div>
             </a>
+
+            <article class="card system-card raffle-case" id="rifa-tribu-bazar" aria-labelledby="rifa-title">
+                <div class="system-text-padding">
+                    <span class="tag">WEB APP + OPERACIÓN EN VIVO</span>
+                    <h3 id="rifa-title">Rifa Tribu Bazar</h3>
+                    <p class="raffle-lead">Del boleto de papel al registro digital. Diseñé, desarrollé y llevé a producción una aplicación web pensada primero para el celular, para digitalizar la rifa presencial de Tribu Bazar con 27 expositores.</p>
+                    <ul class="raffle-features">
+                        <li><strong>Registro por QR, sin descargar una app.</strong> Autocompletado local, validación por PIN del expositor y Pase Celular en pantalla completa para cada marca.</li>
+                        <li><strong>Un sistema para operar el evento.</strong> Panel administrativo protegido, gestión de varias ediciones, cierre automático por horario y modo de proyección para TV.</li>
+                        <li><strong>Preparada para el uso simultáneo.</strong> Operaciones con protección contra doble clic, pruebas de carga y concurrencia, y consentimiento opcional para correo con opción de baja.</li>
+                    </ul>
+                    <!-- Capturas reales de Rifa Tribu Bazar pendientes de incorporar. -->
+                    <details class="raffle-tech">
+                        <summary>Arquitectura y desarrollo</summary>
+                        <p>Next.js 16 (App Router), TypeScript, Tailwind CSS, Supabase (PostgreSQL) y Vercel con subdominio propio. RLS cerrado a accesos públicos y funciones RPC atómicas con idempotencia para evitar operaciones duplicadas.</p>
+                    </details>
+                    <a class="project-visit" href="https://rifa.tribubazar.com" target="_blank" rel="noopener noreferrer">Visitar la interfaz ↗</a>
+                </div>
+            </article>
         </section>
 
         
